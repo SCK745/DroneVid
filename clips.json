@@ -1,0 +1,44 @@
+{
+  "clips": [
+    {
+      "id": "CL_001",
+      "name": "DJI_0056",
+      "file": "videos/DJI_0056.mp4",
+      "poster": "posters/DJI_0056.jpg",
+      "tag": "DJI",
+      "dim": "960x540",
+      "size": "23MB",
+      "fmt": "H.264"
+    },
+    {
+      "id": "CL_002",
+      "name": "DJI_0160",
+      "file": "videos/DJI_0160.mp4",
+      "poster": "posters/DJI_0160.jpg",
+      "tag": "DJI",
+      "dim": "960x540",
+      "size": "14MB",
+      "fmt": "H.264"
+    },
+    {
+      "id": "CL_003",
+      "name": "DJI_0161",
+      "file": "videos/DJI_0161.mp4",
+      "poster": "posters/DJI_0161.jpg",
+      "tag": "DJI",
+      "dim": "1920x1080",
+      "size": "54MB",
+      "fmt": "H.264"
+    },
+    {
+      "id": "CL_004",
+      "name": "M300_VIDEO",
+      "file": "videos/M300-Video.mp4",
+      "poster": "posters/M300-Video.jpg",
+      "tag": "MATRICE_300",
+      "dim": "1920x1080",
+      "size": "13MB",
+      "fmt": "H.264"
+    }
+  ]
+}

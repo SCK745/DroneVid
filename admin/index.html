@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DroneVid // ADMIN_CONSOLE</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+<div class="grid-overlay" aria-hidden="true"></div>
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">◢</span>
+    <span class="brand-name">DRONE<span class="accent">VID</span> // ADMIN</span>
+  </div>
+  <nav class="topnav">
+    <a href="../">← BACK_TO_SITE</a>
+    <a href="https://github.com/SCK745/DroneVid" target="_blank" rel="noopener">REPO ↗</a>
+  </nav>
+  <div class="status">
+    <span class="dot" id="auth-dot"></span>
+    <span class="status-text" id="auth-text">UNAUTHENTICATED</span>
+  </div>
+</header>
+
+<main class="admin-main">
+
+  <section class="admin-section">
+    <div class="section-head">
+      <span class="section-num">00</span>
+      <h2 class="section-title">AUTH_<span class="accent">TOKEN</span></h2>
+      <span class="section-rule"></span>
+    </div>
+    <div class="auth-panel">
+      <p class="auth-blurb">
+        Paste a GitHub fine-grained PAT scoped to <code>SCK745/DroneVid</code> with
+        <strong>Contents: read &amp; write</strong>. Stored in <code>sessionStorage</code> only —
+        cleared when you close the tab.
+      </p>
+      <div class="auth-row">
+        <input type="password" id="pat-input" placeholder="github_pat_..." autocomplete="off" spellcheck="false" />
+        <button class="btn" id="pat-save">SAVE_TOKEN</button>
+        <button class="btn ghost" id="pat-clear">CLEAR</button>
+        <a class="btn ghost" id="pat-new" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">CREATE_PAT ↗</a>
+      </div>
+      <div class="auth-result" id="auth-result"></div>
+    </div>
+  </section>
+
+  <section class="admin-section">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">CURRENT_<span class="accent">CLIPS</span></h2>
+      <span class="section-rule"></span>
+    </div>
+    <div class="clip-list" id="clip-list">
+      <div class="empty">// LOADING_CLIPS</div>
+    </div>
+  </section>
+
+  <section class="admin-section">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">ADD_<span class="accent">CLIP</span></h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <form class="add-form" id="add-form">
+      <label class="field">
+        <span class="field-label">SOURCE_MP4</span>
+        <input type="file" id="add-file" accept="video/mp4,video/quicktime" required />
+        <span class="field-hint">Recommended &lt; 100MB. Larger files may be rejected by the GitHub Contents API.</span>
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">DISPLAY_NAME</span>
+          <input type="text" id="add-name" placeholder="DJI_0200" pattern="[A-Za-z0-9_\-]+" required />
+        </label>
+        <label class="field">
+          <span class="field-label">TAG</span>
+          <input type="text" id="add-tag" placeholder="DJI" value="DJI" required />
+        </label>
+      </div>
+      <button type="submit" class="btn primary" id="add-submit">
+        <span class="cta-text">UPLOAD_CLIP</span>
+        <span class="cta-arrow">→</span>
+      </button>
+      <div class="progress" id="progress" hidden>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="progress-text" id="progress-text">// IDLE</div>
+      </div>
+    </form>
+
+    <div class="preview" id="preview" hidden>
+      <div class="preview-label">POSTER_PREVIEW</div>
+      <canvas id="preview-canvas" width="480" height="270"></canvas>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="year"></span> SEAN_KILEY // DRONEVID</span>
+  <span class="foot-coord">ADMIN_CONSOLE_v1</span>
+</footer>
+
+<script src="admin.js"></script>
+</body>
+</html>

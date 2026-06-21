@@ -482,6 +482,16 @@ a.meta-value { color: var(--accent); }
   background: rgba(5, 7, 9, 0.85);
 }
 
+.empty {
+  font-family: var(--mono);
+  color: var(--ink-faint);
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  padding: 48px 0;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
 /* ------------------------------------------------------------
    Responsive
    ------------------------------------------------------------ */
