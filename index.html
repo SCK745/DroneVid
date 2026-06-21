@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DroneVid // Sean Kiley</title>
+<meta name="description" content="Aerial cinematography reel by Sean Kiley. DJI and M300 drone footage." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="grid-overlay" aria-hidden="true"></div>
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">◢</span>
+    <span class="brand-name">DRONE<span class="accent">VID</span></span>
+  </div>
+  <nav class="topnav">
+    <a href="#reel">REEL</a>
+    <a href="#archive">ARCHIVE</a>
+    <a href="#meta">META</a>
+    <a href="https://github.com/sckiley745/DroneVid" target="_blank" rel="noopener">GITHUB ↗</a>
+  </nav>
+  <div class="status">
+    <span class="dot"></span>
+    <span class="status-text">LIVE_FEED // <span id="clock">--:--:--</span></span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-meta">
+    <div class="row">
+      <span class="label">PILOT</span><span class="value">SEAN_KILEY</span>
+    </div>
+    <div class="row">
+      <span class="label">FLEET</span><span class="value">DJI / MATRICE_300</span>
+    </div>
+    <div class="row">
+      <span class="label">UNITS</span><span class="value" id="unit-count">0</span>
+    </div>
+  </div>
+
+  <h1 class="hero-title">
+    <span class="ghost">// AERIAL</span><br />
+    <span class="solid">CINEMATOGRAPHY</span><br />
+    <span class="ghost">/ RECONNAISSANCE</span>
+  </h1>
+
+  <p class="hero-sub">
+    A curated archive of drone footage. Captured, ingested, transcoded, served.
+  </p>
+
+  <a class="cta" href="#reel">
+    <span class="cta-line"></span>
+    <span class="cta-text">ENTER_THE_REEL</span>
+    <span class="cta-arrow">→</span>
+  </a>
+</section>
+
+<section id="reel" class="reel">
+  <div class="section-head">
+    <span class="section-num">01</span>
+    <h2 class="section-title">REEL_<span class="accent">001</span></h2>
+    <span class="section-rule"></span>
+  </div>
+
+  <div class="grid" id="video-grid">
+    <!-- cards injected by script.js -->
+  </div>
+</section>
+
+<section id="archive" class="archive">
+  <div class="section-head">
+    <span class="section-num">02</span>
+    <h2 class="section-title">ARCHIVE_<span class="accent">LOG</span></h2>
+    <span class="section-rule"></span>
+  </div>
+  <div class="archive-table" id="archive-table">
+    <!-- rows injected by script.js -->
+  </div>
+</section>
+
+<section id="meta" class="meta">
+  <div class="section-head">
+    <span class="section-num">03</span>
+    <h2 class="section-title">META_<span class="accent">DATA</span></h2>
+    <span class="section-rule"></span>
+  </div>
+  <div class="meta-grid">
+    <div class="meta-card">
+      <span class="meta-label">REPOSITORY</span>
+      <a class="meta-value" href="https://github.com/sckiley745/DroneVid" target="_blank" rel="noopener">github.com/sckiley745/DroneVid</a>
+    </div>
+    <div class="meta-card">
+      <span class="meta-label">STACK</span>
+      <span class="meta-value">HTML / CSS / VANILLA_JS</span>
+    </div>
+    <div class="meta-card">
+      <span class="meta-label">CODEC</span>
+      <span class="meta-value">H.264 // MP4</span>
+    </div>
+    <div class="meta-card">
+      <span class="meta-label">CONTACT</span>
+      <a class="meta-value" href="mailto:seankiley6@gmail.com">seankiley6@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>© <span id="year"></span> SEAN_KILEY // DRONEVID</span>
+  <span class="foot-coord">N 39.1653° / W 86.5264°</span>
+</footer>
+
+<!-- Lightbox player -->
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-frame">
+    <button class="player-close" id="player-close" aria-label="Close player">×</button>
+    <div class="player-hud">
+      <span id="player-id">--</span>
+      <span id="player-title">--</span>
+    </div>
+    <video id="player-video" controls playsinline preload="metadata"></video>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
